@@ -202,8 +202,7 @@ Model = Literal[
     "DeepSeek-V3-0324",
     "DeepSeek-R1-0528",
     "DeepSeek-R1-Distill-Llama-70B",
-    "deepseek-chat",
-    "deepseek-reasoner",
+    "deepseek-flash",
     "gemma-3-27b-it",
     "gemini-3.6-flash",
     "gemini-3.5-flash",
@@ -216,6 +215,6 @@ Model = Literal[
     "recursive/flint-v1.1:free",
     "~recursive/flint-latest:free",
     "stealth/tinsel-alpha",
-    "mimo-v2.5-pro",
-    "mimo-v2.5",
+    "mimo-v2.6-pro",
+    "mimo-v2.6-flash",
 ]
