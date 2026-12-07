@@ -17,13 +17,12 @@ llm = AsyncChatOpenAI(
 )
 
 
-@link_llm("z-ai/glm-4.5-air:free")
-@link_llm("qwen/qwen3-coder:free")
-@link_llm("qwen/qwen3.6-plus:free")
-@link_llm("stepfun/step-3.5-flash:free")
-@link_llm("arcee-ai/trinity-mini:free")
-@link_llm("nvidia/nemotron-3-nano-30b-a3b:free")
-@link_llm("nvidia/nemotron-3-super-120b-a12b:free")
+@link_llm("nvidia/nemotron-3.5-super-vl:free")
+@link_llm("nvidia/nemotron-3-ultra-550b-a55b:free")
+@link_llm("particle-ai/particle-1:free")
+@link_llm("recursive/flint-v1.1:free")
+@link_llm("~recursive/flint-latest:free")
+@link_llm("stealth/tinsel-alpha")
 class OpenRouter(AsyncChatOpenAI):
     complete = staticmethod(patch.chat.acomplete(llm.complete))
     generate = staticmethod(patch.chat.agenerate(llm.generate))
