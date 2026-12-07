@@ -7,6 +7,7 @@ from .deepseek import deepseek
 from .dispatch import find_llm
 from .google import google
 from .groq import groq
+from .kimi import kimi
 from .minimax import minimax
 from .openai import openai
 from .openrouter import openrouter
@@ -14,6 +15,7 @@ from .qwen import qwen
 from .sambanova import sambanova
 from .siliconflow import siliconflow
 from .xai import xai
+from .xiaomi import xiaomi
 from .yi import yi
 from .zai import zai
 
@@ -32,7 +34,13 @@ Model = Literal[
     "gpt-4.1-mini-2025-04-14",
     "gpt-4.1-nano",
     "gpt-4.1-nano-2025-04-14",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-5.6-luna",
+    "gpt-5.5",
     "gpt-5.4",
+    "gpt-5.4-mini",
+    "gpt-5.4-nano",
     "gpt-5.3-codex",
     "gpt-5.3-codex-spark",
     "gpt-5.2",
@@ -123,8 +131,15 @@ Model = Literal[
     "glm-4.6",
     "glm-4.6v",
     "glm-4.7",
-    "claude-3-haiku-20240307",
-    "claude-3-sonnet-20240229",
+    "glm-5",
+    "glm-5.1",
+    "claude-sonnet-4-6",
+    "claude-opus-4-6",
+    "claude-opus-4-7",
+    "claude-opus-4-8",
+    "claude-sonnet-5",
+    "claude-opus-5",
+    "claude-fable-5",
     "llama-3.1-8b-instant",
     "llama-3.3-70b-versatile",
     "meta-llama/llama-4-scout-17b-16e-instruct",
@@ -186,28 +201,24 @@ Model = Literal[
     "DeepSeek-V3.1",
     "DeepSeek-V3.1-cb",
     "DeepSeek-V3.1-Terminus",
+    "DeepSeek-V3.2",
     "DeepSeek-V3-0324",
     "DeepSeek-R1-0528",
     "DeepSeek-R1-Distill-Llama-70B",
-    "deepseek-chat",
-    "deepseek-reasoner",
+    "deepseek-flash",
     "gemma-3-27b-it",
-    "gemini-2.0-flash",
-    "gemini-2.0-flash-lite",
-    "gemini-2.0-flash-thinking-exp",
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-3.1-pro-preview",
     "gemini-2.5-pro",
-    "z-ai/glm-4.5-air:free",
-    "qwen/qwen3-coder:free",
-    "kwaipilot/kat-coder-pro:free",
-    "alibaba/tongyi-deepresearch-30b-a3b:free",
-    "allenai/olmo-3-32b-think:free",
-    "allenai/olmo-3.1-32b-think:free",
-    "arcee-ai/trinity-mini:free",
-    "tngtech/tng-r1t-chimera:free",
-    "mistralai/devstral-2512:free",
-    "nex-agi/deepseek-v3.1-nex-n1:free",
-    "nvidia/nemotron-3-nano-30b-a3b:free",
-    "xiaomi/mimo-v2-flash:free",
+    "gemini-3-flash-preview",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "particle-ai/particle-1:free",
+    "recursive/flint-v1.1:free",
+    "~recursive/flint-latest:free",
+    "stealth/tinsel-alpha",
+    "mimo-v2.6-pro",
+    "mimo-v2.6-flash",
+    "k3.1-pro",
 ]
