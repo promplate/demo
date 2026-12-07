@@ -7,6 +7,7 @@ from .deepseek import deepseek
 from .dispatch import find_llm
 from .google import google
 from .groq import groq
+from .kimi import kimi
 from .minimax import minimax
 from .openai import openai
 from .openrouter import openrouter
@@ -217,4 +218,5 @@ Model = Literal[
     "stealth/tinsel-alpha",
     "mimo-v2.6-pro",
     "mimo-v2.6-flash",
+    "k3.1-pro",
 ]

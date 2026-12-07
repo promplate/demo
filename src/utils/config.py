@@ -34,6 +34,8 @@ class Config(BaseSettings):
     xai_base_url: str = "https://api.x.ai/v1"
     xiaomi_api_key: str = ""
     xiaomi_base_url: str = "https://api.xiaomimimo.com/v1"
+    kimi_api_key: str = ""
+    kimi_base_url: str = "https://api.moonshot.cn/v1"
     yi_api_key: str = ""
     yi_base_url: str = "https://api.lingyiwanwu.com/v1"
 
