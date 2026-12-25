@@ -34,7 +34,7 @@ entrypoint = "src.entry:app"
 [dependency-groups]
 dev = [
     "isort~=9.0.2",
-    "black~=26.10.1",
+    "black~=26.12.0",
     "dotenv.pth~=1.0",
 ]
 
